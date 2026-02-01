@@ -1,0 +1,517 @@
+<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.01//EN" "http://www.w3.org/TR/html4/strict.dtd">
+<html lang="en">
+<head>
+	<meta http-equiv="content-type" content="text/html;charset=utf-8">
+	<title>Circle Studio - Portfolio Landing HTML Template Documentation</title>
+	<!-- Framework CSS -->
+	<link rel="stylesheet" href="assets/blueprint-css/screen.css" type="text/css" media="screen, projection">
+	<link rel="stylesheet" href="assets/blueprint-css/print.css" type="text/css" media="print">
+	<!--[if lt IE 8]><link rel="stylesheet" href="assets/blueprint-css/ie.css" type="text/css" media="screen, projection"><![endif]-->
+	<link rel="stylesheet" href="assets/blueprint-css/plugins/fancy-type/screen.css" type="text/css" media="screen, projection">
+	<style type="text/css" media="screen">
+		p, table, hr, .box { margin-bottom:25px; }
+		.box p { margin-bottom:10px; }
+	</style>
+</head>
+
+
+<body>
+	<div class="container">
+	
+		<h3 class="center alt">&ldquo;Circle Studio&rdquo; Documentation by &ldquo;EXSYthemes&rdquo; v1.0</h3>
+		
+		<hr>
+		
+		<h1 class="center">&ldquo;Circle Studio&rdquo;</h1>
+		
+		<div class="borderTop">
+			<div class="span-6 colborder info prepend-1">
+				<p class="prepend-top">
+					<strong>
+					Created: 25/04/2018<br>
+					By: EXSYthemes<br>
+					Email: <a href="mailto:info@exsythemes.com">info@exsythemes.com</a>
+					</strong>
+				</p>
+			</div><!-- END div .span-6 -->		
+	
+			<div class="span-12 last">
+				<p class="prepend-top append-0">Thank you for purchasing my theme. If you have any questions that are beyond the scope of this help file, please feel free to email via my user page contact form <a href="https://themeforest.net/user/exsythemes">here</a>. Thanks so much!</p>
+			</div>
+		</div><!-- END div .borderTop -->
+		
+		<hr>
+		
+		<h2 id="top" class="alt">Table of Contents</h2>
+		<ol class="alpha">
+			<li><a href="#filesStructure">Files Structure</a></li>
+			<li><a href="#htmlStructure">HTML Structure</a></li>
+			<li><a href="#cssFiles">CSS Files and Structure</a></li>
+			<li><a href="#javascript">JavaScript</a></li>
+		</ol>
+		
+		<hr>
+		
+		<h3 id="filesStructure"><strong>A) Files Structure</strong> - <a href="#top">top</a></h3>
+		<p>The template is open source and does not require special installation. There are also minimized and conventional versions of styles and scripts: min - minimized (main.min.css), no min - normal (main.css).</p>
+		<p>All photos shown in the preview images are for demonstration only and not included in the template files you download. In the downloaded template all images are replaced by image service placehold.it
+</p>
+		<p>Structure:<br/>
+		<strong>static/css/</strong> - style files<br/>
+		- animate.css - styles animation<br/>
+		- fontello.css - font styles<br/>
+		- main.css - default all styles<br/>
+		- simplelightbox.min.css - default lightbox styles (minify)<br/>
+		<strong>static/fonts/</strong> - font files<br/>
+		<strong>static/img/</strong> - images files<br/>
+		<strong>static/js/</strong> - jquery script files<br/>
+		- jquery-1.9.1.js - jquery (minify)<br/>
+		- jquery.counterup.min.js - jquery counterup plugin (minify)<br/>
+		- jquery.singlePageNav.min.js - jquery singlePageNav plugin (minify)<br/>
+		- main.js - jquery and script<br/>
+		- simple-lightbox.min.js - simple lightbox gallery (minify)<br/>
+		- slick.min.js - jquery slick slider (minify)<br/>
+		- viewportchecker.min.js - jquery viewportchecker plugin (minify)<br/>
+		- waypoints.min.js - jquery waypoints (minify)<br/>
+		index.html - main page
+		</p> 
+
+		<hr>
+		
+		<h3 id="htmlStructure"><strong>A) HTML Structure</strong> - <a href="#top">top</a></h3>
+		<p>This theme is a fixed layout with three+ columns. All of the information within the main content area is nested within a div with an id of "container".</p>
+		
+		<p>Section Slider:</p>
+		
+		<pre style="overflow: scroll;">
+	&lt;div id="home" class="slider-head">
+            &lt;div class="slider-head__wrap slider-1">
+                &lt;a href="#" class="slider-1__item">
+                    &lt;img src="http://placehold.it/1920x800" alt="">
+                &lt;/a>
+                &lt;a href="#" class="slider-1__item">
+                    &lt;img src="http://placehold.it/1920x800" alt="">
+                &lt;/a>
+                &lt;a href="#" class="slider-1__item">
+                    &lt;img src="http://placehold.it/1920x800" alt="">
+                &lt;/a>
+            &lt;/div>
+            &lt;div class="wrap-arrows clearfix">
+                &lt;button class="icon-right-chevron arrow-left">&lt;/button>
+                &lt;button class="icon-right-chevron arrow-right">&lt;/button>
+            &lt;/div>
+        &lt;/div>
+		</pre>
+		
+		<p>
+			<strong>http://placehold.it/1920x800</strong> - slide image
+		</p>
+		<p>Section Portfolio:</p>
+		
+		<pre style="overflow: scroll;">
+		&lt;div class="briefcase__item wow fadeIn" data-wow-daley="0.4s" style="background-image: url('http://placehold.it/740x740'); visibility: visible; animation-delay: 0.4s; animation-name: fadeIn;">
+                &lt;div class="briefcase__item-inner">
+                    &lt;div class="briefcase__cover cover">
+                        &lt;h3 class="cover__title">Exsy&lt;/h3>
+                        &lt;a href="static/image/content/740.png" class="cover__link btn btn_style1">
+                            &lt;i class="icon-eye">&lt;/i>
+                        &lt;/a>
+                    &lt;/div>
+                &lt;/div>
+            &lt;/div>
+		</pre>
+		
+		<p>
+			<strong>data-wow-daley</strong> - time of occurrence block<br/>
+			<strong>background-image</strong> - image portfolio<br/>
+			<strong>static/image/content/740.png</strong> - open image
+		</p>
+		<hr>
+
+		<h3 id="cssFiles"><strong>B) CSS Files and Structure</strong> - <a href="#top">top</a></h3>
+
+		<p>This template uses multiple style files. There is a main stylesheet (style.css) and auxiliary style files.</p> 
+
+		<p>Main file contains all of the specific stylings for the page. The file is separated into sections using:</p>  
+
+<pre>
+/***********************************
+/* 1.BODY */
+/***********************************/
+
+	some code
+
+/***********************************/
+/* 2.HEADER */
+/***********************************/
+	
+	some code
+	
+/***********************************
+/* 3.CONTENT */
+/***********************************/
+
+	some code
+	
+	etc, etc. 
+</pre>
+		
+		<p>Specification Style</p> 
+
+
+<pre>	
+[Color codes]
+
+Background:	#fff
+Text:	#222
+
+a (standard):	#222 (dark grey)
+a (active):	#222 (dark grey)
+
+font-family: 'Open Sans'; (text)
+</pre>
+
+		<hr>
+		
+		<h3 id="javascript"><strong>C) JavaScript</strong> - <a href="#top">top</a></h3>
+		
+		<p>This theme imports one Javascript files, which contains</p>
+		
+		<ol>
+			<li>jQuery v1.9.1</li>
+			<li>jQuery Counter up v1.0</li>
+			<li>jQuery SinglePageNav Plugin v1.2.1</li>
+			<li>jQuery Simple Lightbox Plugin</li>
+			<li>jQuery Slick Slider Version: 1.6.0</li>
+			<li>jQuery Viewportchecker Plugin v1.8.7</li>
+			<li>jQuery Waypoints Plugin v2.0.3</li>
+			<li>Custom scripts:</li>
+		</ol>
+		  
+<pre>	
+$(document).on('ready', function() {
+	"use strict";
+	
+	/* 1. Preloader */
+	$(window).on('load', function() { 
+	   $('.status').fadeOut();
+	   $('.preloader').delay(350).fadeOut('slow'); 
+	}); 
+	/* END 1. Preloader */
+
+	/* 2. SinglePageNav */
+	var navInneer = $(".h-nav");
+    navInneer.singlePageNav({
+        updateHash: false,
+        filter: ":not(.external)",
+        offset: 50,
+        speed: 1000,
+        currentClass: "current",
+        easing: "swing"
+    });
+	/* END 2. SinglePageNav */
+
+    /* 3. Fixed Header */
+    $(window).scroll(function() {
+        var top = $(document).scrollTop();
+        var header__outer = $(".header__outer");
+        if (top > 1) {
+            $(header__outer).addClass('fixed');
+        } else {
+            $(header__outer).removeClass('fixed');
+        }
+    });
+    /* 3. END Fixed Header */
+
+    /* 4. Mobile Menu */
+    var menu_mob = $(".menu-mob");
+    $('#menu-btn-open').on('click', function (e) {
+        e.preventDefault();
+        $(menu_mob).addClass('open');
+    });
+    $('#menu-btn-close').on('click', function (e) {
+        e.preventDefault();
+        $(menu_mob).removeClass('open');
+    });
+    /* 4. END Mobile Menu */
+    
+    /* 5. Carousel Slick */
+    var slider_header = $('.slider-1');
+    var slider_reviews = $('.slider-3');
+
+    slider_header.slick({
+        dots: true,
+        infinite: true,
+        speed: 500,
+        cssEase: 'ease',
+        arrows: false
+    });
+    $('.slider-head .arrow-left').on('click', function(){
+        slider_header.slick('slickPrev');
+    });
+    $('.slider-head .arrow-right').on('click', function(){
+        slider_header.slick('slickNext');
+    });
+    /* * * */
+    slider_reviews.slick({
+        dots: true,
+        infinite: true,
+        speed: 500,
+        cssEase: 'ease',
+        arrows: false,
+        vertical: true
+    });
+    $('.comments__container .arrow-left').on('click', function(){
+        slider_reviews.slick('slickPrev');
+    });
+    $('.comments__container .arrow-right').on('click', function(){
+        slider_reviews.slick('slickNext');
+    });
+    /* 5. END Carousel Slick */
+    
+    /* 6. Gallery Lightbox */
+    $(".briefcase a").simpleLightbox(); 
+    /* 6. END Gallery Lightbox */  
+
+    /* 7. Counter */
+    $('#counter').viewportChecker({
+        classToAdd: 'visible__animated',
+        offset: 100
+    });
+    $('.animate-laod').viewportChecker({
+        classToAdd: 'cssload-ball',
+        offset: 100
+    });
+    $('.counter').counterUp({
+        delay: 10,
+        time: 2000
+    });
+    /* 7. END Counter */
+
+    /* 8. Animate */
+        new WOW().init();
+    /* 8. END Animate */
+
+    /* 9. Google Maps */
+    function initMap() {
+        var centerLatLng = new google.maps.LatLng(46.463943, 30.745040);
+        var mapOptions = {
+            center: centerLatLng, 
+            zoom: 16,   
+            scrollwheel: false,
+            styles: [{    
+                "featureType": "water",
+                "elementType": "geometry.fill",
+                "stylers": [{
+                    "color": "#d3d3d3"
+                }]
+            },
+                {
+                    "featureType": "transit",
+                    "stylers": [{
+                        "color": "#808080"
+                    },
+                        {
+                            "visibility": "off"
+                        }
+                    ]
+                },
+                {
+                    "featureType": "road.highway",
+                    "elementType": "geometry.stroke",
+                    "stylers": [{
+                        "visibility": "on"
+                    },
+                        {
+                            "color": "#b3b3b3"
+                        }
+                    ]
+                },
+                {
+                    "featureType": "road.highway",
+                    "elementType": "geometry.fill",
+                    "stylers": [{
+                        "color": "#ffffff"
+                    }]
+                },
+                {
+                    "featureType": "road.local",
+                    "elementType": "geometry.fill",
+                    "stylers": [{
+                        "visibility": "on"
+                    },
+                        {
+                            "color": "#ffffff"
+                        },
+                        {
+                            "weight": 1.8
+                        }
+                    ]
+                },
+                {
+                    "featureType": "road.local",
+                    "elementType": "geometry.stroke",
+                    "stylers": [{
+                        "color": "#d7d7d7"
+                    }]
+                },
+                {
+                    "featureType": "poi",
+                    "elementType": "geometry.fill",
+                    "stylers": [{
+                        "visibility": "on"
+                    },
+                        {
+                            "color": "#ebebeb"
+                        }
+                    ]
+                },
+                {
+                    "featureType": "administrative",
+                    "elementType": "geometry",
+                    "stylers": [{
+                        "color": "#a7a7a7"
+                    }]
+                },
+                {
+                    "featureType": "road.arterial",
+                    "elementType": "geometry.fill",
+                    "stylers": [{
+                        "color": "#ffffff"
+                    }]
+                },
+                {
+                    "featureType": "road.arterial",
+                    "elementType": "geometry.fill",
+                    "stylers": [{
+                        "color": "#ffffff"
+                    }]
+                },
+                {
+                    "featureType": "landscape",
+                    "elementType": "geometry.fill",
+                    "stylers": [{
+                        "visibility": "on"
+                    },
+                        {
+                            "color": "#efefef"
+                        }
+                    ]
+                },
+                {
+                    "featureType": "road",
+                    "elementType": "labels.text.fill",
+                    "stylers": [{
+                        "color": "#696969"
+                    }]
+                },
+                {
+                    "featureType": "administrative",
+                    "elementType": "labels.text.fill",
+                    "stylers": [{
+                        "visibility": "on"
+                    },
+                        {
+                            "color": "#737373"
+                        }
+                    ]
+                },
+                {
+                    "featureType": "poi",
+                    "elementType": "labels.icon",
+                    "stylers": [{
+                        "visibility": "off"
+                    }]
+                },
+                {
+                    "featureType": "poi",
+                    "elementType": "labels",
+                    "stylers": [{
+                        "visibility": "off"
+                    }]
+                },
+                {
+                    "featureType": "road.arterial",
+                    "elementType": "geometry.stroke",
+                    "stylers": [{
+                        "color": "#d6d6d6"
+                    }]
+                },
+                {
+                    "featureType": "road",
+                    "elementType": "labels.icon",
+                    "stylers": [{
+                        "visibility": "off"
+                    }]
+                },
+                {},
+                {
+                    "featureType": "poi",
+                    "elementType": "geometry.fill",
+                    "stylers": [{
+                        "color": "#dadada"
+                    }]
+                }
+            ]
+        };
+        var map = new google.maps.Map(document.getElementById("map"), mapOptions);
+        var marker = new google.maps.Marker({
+            position: centerLatLng,               
+            map: map,                             
+            icon: "static/image/general/map-marker.png" 
+        });
+    }
+    google.maps.event.addDomListener(window, "load", initMap);
+    /* 9. END Google Maps */
+    
+    /* 10. Parallax Big Slider */
+	var tops, move;
+	ScrollMenu();
+	$(window).on('scroll load ready', ScrollMenu);
+	function ScrollMenu(){ 
+		tops = $(document).scrollTop();
+		move = tops/2;
+		$(".slider-1__item img").css({
+			top:move
+		});
+	}
+    /* 10. END Parallax Big Slider */
+    
+    /* 11. To Top Button */
+	var back_to_top = $('#goTop');
+    if (back_to_top.length) {
+        var scrollTrigger = 100, // px
+            backToTop = function() {
+                var scrollTop = $(window).scrollTop();
+                if (scrollTop > scrollTrigger) {
+                    back_to_top.addClass('show');
+                } else {
+                    back_to_top.removeClass('show');
+                }
+            };
+        $(window).on('scroll', function() {
+            backToTop();
+        });
+        back_to_top.on('click', function(e) {
+            e.preventDefault();
+            $('html,body').animate({
+                scrollTop: 0
+            }, 700);
+        });
+    };
+    /* 11. END To Top Button */
+});
+</pre>
+
+		
+		<hr>
+		
+		<p>Once again, thank you so much for purchasing this theme. As I said at the beginning, I'd be glad to help you if you have any questions relating to this theme. If you have a more general question relating to the themes, you might consider visiting the forums and asking your question in the "Item Discussion" section.</p> 
+		
+		<p class="append-bottom alt large"><strong>Thanks,<br/>EXSYthemes</strong></p>
+		<p><a href="#top">Go To Table of Contents</a></p>
+		
+		<hr class="space">
+	</div><!-- END div .container -->
+</body>
+</html>
